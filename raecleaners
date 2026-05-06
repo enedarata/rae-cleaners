@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rae Cleaners</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f7f9fc;
+color: #222;
+}
+header {
+background: #0d1b2a;
+color: white;
+padding: 30px 0;
+text-align: center;
+}
+header img {
+width: 140px;
+}
+nav {
+background: #1b263b;
+text-align: center;
+padding: 12px;
+}
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+}
+.hero {
+background: url('[images.pexels.com](https://images.pexels.com/photos/4239033/pexels-photo-4239033.jpeg)');
+background-size: cover;
+background-position: center;
+padding: 140px 20px;
+text-align: center;
+color: white;
+}
+.hero h1 {
+font-size: 48px;
+}
+.btn {
+display: inline-block;
+padding: 12px 25px;
+background: #1b263b;
+color: white;
+border-radius: 5px;
+margin-top: 15px;
+}
+section {
+padding: 60px 20px;
+max-width: 1100px;
+margin: auto;
+}
+h2 {
+text-align: center;
+margin-bottom: 25px;
+}
+.card {
+background: white;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+.services-grid, .pricing-grid, .gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+gap: 20px;
+}
+.gallery-grid img {
+width: 100%;
+border-radius: 12px;
+}
+footer {
+background: #0d1b2a;
+color: white;
+text-align: center;
+padding: 25px;
+margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="[i.imgur.com](https://i.imgur.com/LJxwDkX.png)" alt="Rae Cleaners Logo">
+<h1>Rae Cleaners</h1>
+<p>Professional Cleaning Services</p>
+</header>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Your Home. Your Comfort. Our Job.</h1>
+<p>Reliable • Affordable • Spotless Results</p>
+<a href="#contact" class="btn">Book Now</a>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services-grid">
+<div class="card">
+<h3>Standard Cleaning</h3>
+<p>General home cleaning: kitchens, bathrooms, floors, surfaces, dusting and more.</p>
+</div>
+<div class="card">
+<h3>Deep Cleaning</h3>
+<p>Detailed scrubbing, full sanitation, inside appliances, hard‑to‑reach spots.</p>
+</div>
+<div class="card">
+<h3>Move In / Move Out</h3>
+<p>Perfect for landlords, tenants and property managers needing a full reset clean.</p>
+</div>
+<div class="card">
+<h3>Commercial Cleaning</h3>
+<p>Offices, Airbnb, retail spaces — regular or one‑time cleaning options.</p>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Pricing</h2>
+<div class="pricing-grid">
+<div class="card">
+<h3>Studio / 1 Bedroom</h3>
+<p><strong>$75–$110</strong></p>
+</div>
+<div class="card">
+<h3>2 Bedroom</h3>
+<p><strong>$120–$160</strong></p>
+</div>
+<div class="card">
+<h3>3 Bedroom</h3>
+<p><strong>$170–$220</strong></p>
+</div>
+<div class="card">
+<h3>Deep Cleaning Add‑On</h3>
+<p><strong>+$60–$120</strong></p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Before & After Gallery</h2>
+<div class="gallery-grid">
+
+<img src="[images.pexels.com](https://images.pexels.com/photos/4107281/pexels-photo-4107281.jpeg)" alt="Cleaning Example">
+<img src="[images.pexels.com](https://images.pexels.com/photos/4239152/pexels-photo-4239152.jpeg)" alt="Cleaning Example">
+<img src="[images.pexels.com](https://images.pexels.com/photos/4239036/pexels-photo-4239036.jpeg)" alt="Cleaning Example">
+<img src="[images.pexels.com](https://images.pexels.com/photos/4098795/pexels-photo-4098795.jpeg)" alt="Cleaning Example">
+<img src="[images.pexels.com](https://images.pexels.com/photos/4107277/pexels-photo-4107277.jpeg)" alt="Cleaning Example">
+<img src="[images.pexels.com](https://images.pexels.com/photos/4107163/pexels-photo-4107163.jpeg)" alt="Cleaning Example">
+
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<div class="card">
+<p>
+Rae Cleaners is dedicated to providing spotless cleaning with a personal touch.
+We deliver top‑quality cleaning for homes, apartments, and businesses. Our mission
+is to make your environment shine while giving you peace of mind. Professional,
+friendly, and reliable — every single time.
+</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="card" style="text-align:center;">
+<p><strong>Email:</strong> raecleaners@example.com</p>
+<p><strong>Phone:</strong> (555) 123‑4567</p>
+<p><strong>Location:</strong> Your City, State</p>
+<a class="btn" href="mailto:raecleaners@example.com">Send Email</a>
+</div>
+</section>
+
+<footer>
+© 2026 Rae Cleaners • All Rights Reserved
+</footer>
+
+</body>
+</html>
